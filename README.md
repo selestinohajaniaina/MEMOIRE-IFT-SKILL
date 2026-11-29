@@ -1,10 +1,9 @@
-# Guide de rédaction des mémoires IFT Mahajanga
+# SKILL de rédaction des mémoires IFT Mahajanga
 
-Ce guide permet aux étudiants de l’IFT Mahajanga de préparer leur mémoire avec l’aide d’un assistant IA, en suivant les consignes de présentation de l’établissement.
+Ce `skill` permet aux étudiants de l’IFT Mahajanga de préparer leur mémoire avec l’aide d’un assistant IA, en suivant les consignes de présentation de l’établissement.
 
 Il aide à organiser les parties du mémoire, à rédiger les chapitres, à améliorer les phrases et à vérifier la présentation du document.
 
-Le guide est contenu dans un seul fichier : `SKILL.md`.
 
 ## 1. Ce dont vous avez besoin
 
@@ -12,8 +11,23 @@ Pour commencer, vous avez simplement besoin :
 
 - D’un ordinateur.
 - D’un dossier contenant votre mémoire et les documents de votre projet.
-- Du fichier `SKILL.md` disponible dans ce dépôt.
-- D’un assistant IA capable de lire les fichiers de votre ordinateur, comme Codex, Claude Code ou OpenCode.
+- D’un agent IA déjà installé sur votre ordinateur et capable d’accéder au dossier de votre mémoire.
+
+Si vous n’avez pas encore installé d’agent IA, choisissez l’un des agents ci-dessous et suivez les instructions d’installation de sa documentation officielle pour votre système d’exploitation.
+
+- Codex (OpenAI) - [https://learn.chatgpt.com/docs/cli](https://learn.chatgpt.com/docs/cli)
+- Claude Code (Anthropic) - [https://code.claude.com/docs/en/quickstart#step-1-install-claude-code](https://code.claude.com/docs/en/quickstart#step-1-install-claude-code)
+- OpenCode - [https://opencode.ai/docs/](https://opencode.ai/docs/)
+- Qwen Code - [https://qwenlm.github.io/qwen-code-docs/en/blog/quickstart/getting-started/](https://qwenlm.github.io/qwen-code-docs/en/blog/quickstart/getting-started/)
+- GitHub Copilot CLI - [https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli)
+- Cursor Agent (CLI) - [https://cursor.com/docs/cli/overview](https://cursor.com/docs/cli/overview)
+- Google Antigravity - [https://antigravity.google/download](https://antigravity.google/download)
+- Kiro - [https://kiro.dev/docs/getting-started/installation/](https://kiro.dev/docs/getting-started/installation/)
+- Devin Desktop - [https://devin.ai/download](https://devin.ai/download)
+- Cline - [https://docs.cline.bot/getting-started/installing-cline](https://docs.cline.bot/getting-started/installing-cline)
+- Junie CLI (JetBrains) - [https://junie.jetbrains.com/docs/junie-cli.html](https://junie.jetbrains.com/docs/junie-cli.html)
+- Goose - [https://github.com/aaif-goose/goose/blob/main/documentation/docs/quickstart.md](https://github.com/aaif-goose/goose/blob/main/documentation/docs/quickstart.md)
+- Aider - [https://aider.chat/docs/install.html](https://aider.chat/docs/install.html)
 
 Vous n’avez pas besoin de savoir programmer pour utiliser ce guide.
 

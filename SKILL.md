@@ -1,13 +1,21 @@
----
+```
 name: memoire-ift
 description: Draft, revise, and review IFT Mahajanga reports and theses in accordance with the August 2018 guide.
----
+```
 
 # IFT Mahajanga Thesis
 
 ## Source and Scope
 
 Follow the August 2018 IFT Mahajanga thesis presentation guide. Identify the year of study, thesis type, program, and specialization. Ask for any essential information that is missing. Never invent information, names, results, references, quotations, or page numbers.
+
+## Language requirements
+
+- Always write and edit the memoir in French.
+- Use clear, natural, and academically appropriate French.
+- Keep all academic terminology in French.
+- Follow the official IFT guidelines and preserve their terminology.
+- Communicate with the user in French unless requested otherwise.
 
 ## Document Order and Structure
 
@@ -107,7 +115,7 @@ Treat these lengths as targets from the guide. Never invent content to meet them
 - **Oral presentation.** Keep it to 15 minutes or less. Address the problem statement, choices, hypotheses, methods, and difficulties, and acknowledge those who contributed. Avoid reading aloud or summarizing the entire thesis.
 - **After the defense.** Make corrections within two weeks, obtain academic approval, and submit two final copies.
 
-## Codex Procedure
+## Procedure
 
 1. Identify the thesis type and the applicable requirements.
 2. Propose an outline tailored to the actual topic. Never present examples from the guide as facts about the project.
