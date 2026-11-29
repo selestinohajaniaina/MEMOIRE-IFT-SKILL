@@ -49,30 +49,13 @@ Copiez le fichier `SKILL.md` dans le même dossier que votre mémoire.
 
 Par exemple, si votre mémoire se trouve dans un dossier appelé « Mon mémoire », vous devez obtenir :
 
-<box border radius="lg" padding={3} gap={1}>
-  <row align="center" gap={2}>
-    <icon name="folder" color="secondary"/>
-    **Mon mémoire**
-  </row>
-  <box padding={{left:4}} gap={1}>
-    <row align="center" gap={2}>
-      <icon name="file-text" color="secondary"/>
-      Mon-memoire.docx
-    </row>
-    <row align="center" gap={2}>
-      <icon name="file-text" color="secondary"/>
-      Informations-projet.txt
-    </row>
-    <row align="center" gap={2}>
-      <icon name="file-code" color="secondary"/>
-      **SKILL.md**
-    </row>
-  </box>
-</box>
+```text
+Mon mémoire/
+├── Memoire fin d'etude.docx
+├── SKILL.md
+└── ...
+```
 
-Les fichiers de mémoire et d’informations du projet sont des exemples : utilisez vos propres documents.
-
-Il n’est pas nécessaire de créer un autre dossier ni de télécharger le guide original pour utiliser les instructions contenues dans `SKILL.md`.
 
 ## 4. Demander à l’assistant IA de suivre le guide
 
@@ -85,8 +68,6 @@ Exemple de demande :
 > Je prépare un mémoire de projet de 5e année en informatique à l’IFT Mahajanga.
 >
 > Aide-moi à préparer un plan détaillé conforme au guide. Utilise les informations de mon projet et n’invente aucune donnée.
-
-Avec Codex, vous pouvez également invoquer le skill avec `$memoire-ift` lorsqu’il est installé dans un emplacement reconnu par Codex.
 
 ## 5. Exemples de demandes
 
@@ -118,8 +99,6 @@ Le fichier `SKILL.md` contient notamment des instructions concernant :
 - Les illustrations, tableaux et annexes.
 - Le glossaire, la bibliographie et la webographie.
 - Le style de rédaction.
-
-L’assistant peut vous aider à préparer ces éléments et à vérifier leur conformité, à condition qu’il puisse lire les documents concernés.
 
 ## 7. Conseils importants
 
